@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "mapping": {
+    "status": "unsupported",
+    "externalUserRef": null,
+    "externalKeyRef": null,
+    "updatedAt": "2026-12-04T16:01:52.434Z"
+  },
+  "balance": null,
+  "activities": [],
+  "receipts": {},
+  "outbox": [
+    {
+      "id": "ee613da1-62c6-4b76-8568-b570b2c32a4c",
+      "type": "provision-user",
+      "idempotencyKey": "provision:11111111-1111-4111-8111-111111111111",
+      "status": "blocked",
+      "attempts": 0,
+      "payload": null,
+      "errorCode": "RELAY_CAPABILITY_UNSUPPORTED",
+      "createdAt": "2026-12-04T16:01:52.430Z",
+      "updatedAt": "2026-12-04T16:01:52.430Z"
+    }
+  ]
+}

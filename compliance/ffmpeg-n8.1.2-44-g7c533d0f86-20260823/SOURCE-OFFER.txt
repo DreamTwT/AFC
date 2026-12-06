@@ -1,0 +1,15 @@
+FFmpeg source availability notice
+
+The complete AIFISHER package already includes the retained FFmpeg source and pinned
+build materials at:
+
+  app/compliance/ffmpeg-n8.1.2-44-g7c533d0f86-20260823/source/
+
+No network request or purchase is required to receive those archived materials.
+The original binary distribution and publisher checksums are beside them under
+distribution/. You may copy, study, rebuild and replace the shared FFmpeg runtime
+under the terms in LICENSE.txt, COPYING.LGPLv3 and COPYING.GPLv3.
+
+Upstream project locations are also recorded in provenance.json. Those links are
+for provenance and convenience; the bundled archives are the source copy tied to
+this exact AIFISHER distribution.

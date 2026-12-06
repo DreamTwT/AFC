@@ -1,0 +1,9 @@
+{
+  "format": "aifisher-desktop-update-policy",
+  "schemaVersion": 1,
+  "enabled": true,
+  "manifestUrl": "https://updates.work-fisher.com/channels/pilot/latest.json",
+  "channel": "pilot",
+  "keyId": "aifisher-pilot-2026-01",
+  "publicKeySpki": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZHpjIiNEfeqcDLYYF3Bf1Z7rnH81gEoQ1vatMZMPvy0PnLqj1iK3xpeYEdKQ0Y335CHaR8zU+3rrgmT41DBsOw=="
+}

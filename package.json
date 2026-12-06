@@ -1,0 +1,24 @@
+{
+  "name": "fisherai-canvas",
+  "private": true,
+  "version": "2.0.83",
+  "type": "module",
+  "main": "apps/desktop/shell/main.mjs",
+  "scripts": {
+    "start:web": "node dev-web.mjs",
+    "debug:web": "node dev-web.mjs --inspect",
+    "start:electron": "electron apps/desktop/shell/main.mjs",
+    "debug:electron": "electron --inspect=9229 --remote-debugging-port=9222 apps/desktop/shell/main.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.3",
+    "sqlite3": "6.0.1",
+    "ws": "8.21.2"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  },
+  "engines": {
+    "node": "24.20.0"
+  }
+}

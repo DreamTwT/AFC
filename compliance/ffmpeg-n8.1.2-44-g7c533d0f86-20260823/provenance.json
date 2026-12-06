@@ -1,0 +1,94 @@
+{
+  "format": "aifisher-runtime-provenance-v1",
+  "name": "FFmpeg",
+  "version": "n8.1.2-44-g7c533d0f86-20260823",
+  "distribution": "ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip",
+  "binarySha256": "adf104d3c1eeb1f10ec740ccd3a839e59bf530383677545e7dc24f98ba0e94f4",
+  "binaryArchiveSha256": "5a8278d43291930cc36e4da4486cf57f1ba7c1e88058addb4fc81fb32541e003",
+  "license": "LGPL-3.0-or-later",
+  "sources": [
+    "https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest",
+    "https://github.com/BtbN/FFmpeg-Builds/commit/48576f197ad1c2afb2e0b8efe204919a1afbff54",
+    "https://github.com/FFmpeg/FFmpeg/commit/7c533d0f86f13a06ec93968f6194349665b3536a"
+  ],
+  "runtimeFiles": [
+    {
+      "path": "bin/avcodec-62.dll",
+      "sha256": "3515cd23d748447001acfc25451a1eeb11648525a56cfe325f2bbf14a1b5166c"
+    },
+    {
+      "path": "bin/avdevice-62.dll",
+      "sha256": "82331f8a68937f99328f249b2506ab92154bd5fc9ee3450ecc7a48d7524cec92"
+    },
+    {
+      "path": "bin/avfilter-11.dll",
+      "sha256": "892111ee5d21298ed4bb48d4ca9df69a7cb1d223689295a512d92fae8185f1e2"
+    },
+    {
+      "path": "bin/avformat-62.dll",
+      "sha256": "d46f8dc9531109e78a0e1f2f5ee9eea7d6d95c8b30a451978196ddb474cb24ea"
+    },
+    {
+      "path": "bin/avutil-60.dll",
+      "sha256": "069ff6a33c77b889820522c5483bead7aa359a614189e63a6dd83750b80d31be"
+    },
+    {
+      "path": "bin/ffmpeg.exe",
+      "sha256": "adf104d3c1eeb1f10ec740ccd3a839e59bf530383677545e7dc24f98ba0e94f4"
+    },
+    {
+      "path": "bin/ffprobe.exe",
+      "sha256": "e67de274edadf8be7a16221d6369e30930d96e818cba5805a6241426c5c81842"
+    },
+    {
+      "path": "bin/swresample-6.dll",
+      "sha256": "f3380401a8504d61927aedf363ea109793038b94981d0fa883251c388e28af1e"
+    },
+    {
+      "path": "bin/swscale-9.dll",
+      "sha256": "b3b7d2d2a85d5574e85eb1ec3c7560b395198148f65ad5c7839c681546de038d"
+    }
+  ],
+  "materials": [
+    {
+      "path": "build/configuration.txt",
+      "sha256": "709cd992607140da0bd434289c63c66cd5fbeac4c12cf4e50efe267f70fe5327"
+    },
+    {
+      "path": "COPYING.GPLv3",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "COPYING.LGPLv3",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "distribution/checksums.sha256",
+      "sha256": "a128d45001898439bff49787f82230e3e116a7521b3037ddabf9b9de97b0b9e3"
+    },
+    {
+      "path": "distribution/ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip",
+      "sha256": "5a8278d43291930cc36e4da4486cf57f1ba7c1e88058addb4fc81fb32541e003"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "README.txt",
+      "sha256": "7d36b226ef1b7b388a210f7bfea4bad29b187338017ed0307b326d7bcaf2ee9a"
+    },
+    {
+      "path": "SOURCE-OFFER.txt",
+      "sha256": "2297682c75542f5a3deca8ab4a645519a771f1595c8cd5e8766cdae8b0709bde"
+    },
+    {
+      "path": "source/BtbN-FFmpeg-Builds-source.tar.gz",
+      "sha256": "04b2fcde9a02e2d42c8cb69fe43b912f127746dbc859118b0f81cd124971f8a4"
+    },
+    {
+      "path": "source/ffmpeg-source.tar.gz",
+      "sha256": "6439e4277bccdb3224a64db06f0dd39b5272d8a1aab9b1a6a80c794e44e21860"
+    }
+  ]
+}

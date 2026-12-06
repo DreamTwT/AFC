@@ -1,0 +1,23 @@
+{
+  "format": "aifisher-runtime-provenance-v1",
+  "name": "Node.js",
+  "version": "24.20.0",
+  "distribution": "node-v24.20.0-win-x64.zip",
+  "binarySha256": "5c976096e04e5c2c1f091938926234cc9fbebfe9787ddd149351b3b0ecc707b5",
+  "binaryArchiveSha256": "6cac9ffbca8f6a47091e4b5c772e0606049c3871cb67d900c0cedde630e545ba",
+  "license": "MIT",
+  "sources": [
+    "https://nodejs.org/download/release/v24.20.0/",
+    "https://nodejs.org/download/release/v24.20.0/node-v24.20.0.tar.xz"
+  ],
+  "materials": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9"
+    },
+    {
+      "path": "SHASUMS256.txt",
+      "sha256": "c614a913a302d35d1c3a1348d07d84c52e28dceb0b97fd91e4ade05906ca2bd7"
+    }
+  ]
+}

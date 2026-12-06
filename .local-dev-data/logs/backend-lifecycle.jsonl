@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-04T16:01:52.506Z","processId":23332,"event":"started"}
+{"timestamp":"2026-12-04T16:41:44.235Z","processId":23332,"event":"shutdown-requested","reason":"SIGINT"}
